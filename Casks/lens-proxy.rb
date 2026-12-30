@@ -1,6 +1,6 @@
 cask "lens-proxy" do
-  version "1.14.0"
-  sha256 "088715c14fe4443eaec474f89d0a10188eb4d94bacba9b273edb0d105f996859"
+  version "1.15.0"
+  sha256 "f8795ec2d6e5a6632bb013d943e5e0fecb23cc6cd1527c8d4e92169685042b00"
 
   url "https://whitehyun.github.io/lens-updates/Lens-#{version}.dmg",
       verified: "whitehyun.github.io/lens-updates/"
